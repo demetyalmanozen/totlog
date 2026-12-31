@@ -5,7 +5,7 @@
 <h1 align="center">TotLog</h1>
 
 <p align="center">
-  A calm, mobile-first baby log for sleep, feedings and diapers, by tap or by voice.
+  A calm, mobile-first baby tracking app for logging sleep, feedings, and diapers by tap or by voice.
 </p>
 
 <p align="center">
