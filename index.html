@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#E1DED2">
+  <meta name="color-scheme" content="light">
+  <title>TotLog</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@700&amp;family=Poppins:wght@400;700&amp;family=Rochester&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Small control icons the Figma frame doesn't include. The rest are files in assets/. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5.500 12.500 4.500 4.500 8.500-9.500"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6.500 6.500 11 11M17.500 6.500l-11 11"/></symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24"><path d="M6 12h12"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M6 12h12M12 6v12"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- Desktop preview only: hidden on phones by styles.css -->
+  <div class="stage-bar" data-shell>
+    <label><input type="checkbox" id="bezel-toggle" checked> Show device frame</label>
+  </div>
+
+  <div class="device" id="device">
+    <div class="app" id="app">
+      <header class="topbar" data-shell>
+        <button type="button" id="open-profile" aria-label="Profile"><span class="glyph glyph-profile"></span><img alt=""></button>
+        <span class="logo"><img src="assets/logo.png" alt="TotLog"></span>
+        <span class="topbar-title" aria-hidden="true">Child’s Profile</span>
+        <button type="button" id="open-settings" aria-label="Settings"><span class="glyph glyph-settings"></span></button>
+      </header>
+
+      <!-- Home puts its "Saved" message here -->
+      <div class="toast-slot" id="toast" role="status"></div>
+
+      <main class="views" data-shell>
+        <section class="view" id="view-home" aria-label="Home"></section>
+
+        <section class="view view-voice" id="view-voice" aria-label="Voice Log" hidden></section>
+
+        <section class="view view-overview" id="view-overview" aria-label="Overview" hidden></section>
+
+        <section class="view view-timeline" id="view-timeline" aria-label="Timeline" hidden></section>
+
+        <section class="view view-soon" id="view-caregivers" aria-labelledby="soon-caregivers" hidden>
+          <span class="glyph glyph-caregivers"></span>
+          <h2 id="soon-caregivers" tabindex="-1">Caregivers isn't built yet</h2>
+          <p id="caregivers-note"></p>
+          <a class="btn btn-quiet" href="#home">Go to Home</a>
+        </section>
+
+        <section class="view view-profile" id="view-profile" aria-label="Child’s Profile" hidden></section>
+      </main>
+
+      <nav class="bottomnav" aria-label="Main" data-shell>
+        <a href="#home" data-tab="home"><span class="glyph glyph-home"></span><span class="tab-label">Home</span></a>
+        <a href="#overview" data-tab="overview"><span class="glyph glyph-overview"></span><span class="tab-label">Overview</span></a>
+        <a href="#voice" data-tab="voice"><span class="glyph glyph-voice"></span><span class="tab-label">Voice Log</span></a>
+        <a href="#timeline" data-tab="timeline"><span class="glyph glyph-timeline"></span><span class="tab-label">Timeline</span></a>
+        <a href="#caregivers" data-tab="caregivers"><span class="glyph glyph-caregivers"></span><span class="tab-label">Caregivers</span></a>
+      </nav>
+
+      <!-- Home opens its log and edit forms here -->
+      <div class="sheet-layer" id="sheet-layer" hidden></div>
+    </div>
+  </div>
+
+  <script src="js/baseline.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/summary.js"></script>
+  <script src="js/components/home.js"></script>
+  <script src="js/components/trends.js"></script>
+  <script src="js/components/overview.js"></script>
+  <script src="js/voice.js"></script>
+  <script src="js/components/voice-sheet.js"></script>
+  <script src="js/components/timeline.js"></script>
+  <script src="js/components/profile.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
