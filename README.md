@@ -29,7 +29,7 @@
 
 ## About
 
-TotLog, an app developed and impreveod based on a real user experience research, that helps parents and caregivers keep track of a baby's day without fuss. Log a nap, bottle or diaper in a couple of taps, or say it out loud when your hands are full. The app then turns those entries into a plain-language overview, simple trends and a day-by-day timeline.
+TotLog, an app developed and improved based on a real user experience research, that helps parents and caregivers keep track of a baby's day without fuss. Log a nap, bottle or diaper in a couple of taps, or say it out loud when your hands are full. The app then turns those entries into a plain-language overview, simple trends and a day-by-day timeline.
 
 The design follows a light, gentle style: no alarms, no red warnings, and a day with nothing logged is simply left empty.
 
