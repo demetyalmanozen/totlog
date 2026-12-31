@@ -1,6 +1,6 @@
 # TotLog
 
-A mobile-first baby log for naps, feedings and diapers. Plain HTML, CSS and JavaScript with no build step.
+A mobile-first baby log app for naps, feedings and diapers, developed and improved based on real user experience research results.
 
 ## Run it
 
