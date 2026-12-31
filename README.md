@@ -33,6 +33,8 @@ TotLog, an app developed and impreveod based on a real user experience research,
 
 The design follows a light, gentle style: no alarms, no red warnings, and a day with nothing logged is simply left empty.
 
+### Interact with the app here: https://demetyalmanozen.github.io/totlog/
+
 ## Features
 
 | Screen | What it does |
